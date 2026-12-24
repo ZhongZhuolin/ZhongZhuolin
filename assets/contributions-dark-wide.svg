@@ -12,7 +12,7 @@
     .busiest { fill: #8fb3e0 }
     circle { fill: #929ba7; opacity: .6 }
   </style>
-  <text class="ink total" x="-1" y="40">136</text>
+  <text class="ink total" x="-1" y="40">137</text>
   <text x="54" y="40">contributions in the past year</text>
   <text class="peak" x="880" y="40" text-anchor="end">30 in the week of Mar 15</text>
   <circle cx="4.5" cy="113" r="1"/>
@@ -67,7 +67,7 @@
   <circle cx="818.1" cy="113" r="1"/>
   <circle cx="834.7" cy="113" r="1"/>
   <circle cx="851.3" cy="113" r="1"/>
-  <rect class="bar" x="863.4" y="112.067" width="9.1" height="1.93333" rx="0.966667"/>
+  <rect class="bar" x="863.4" y="110.133" width="9.1" height="3.86667" rx="1.93333"/>
   <text class="month" x="33.2" y="136">Jan</text>
   <text class="month" x="99.6" y="136">Feb</text>
   <text class="month" x="166.0" y="136">Mar</text>
