@@ -2,7 +2,7 @@
   <source media="(min-width: 601px) and (prefers-color-scheme: dark)" srcset="assets/banner-dark-wide.svg">
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/banner-dark-narrow.svg">
   <source media="(max-width: 600px)" srcset="assets/banner-light-narrow.svg">
-  <img src="assets/banner-light-wide.svg" width="100%" alt="Walter Zhong, Incoming SWE Intern at Northrop Grumman, Computer Science at NJIT">
+  <img src="assets/banner-light-wide.svg" width="100%" alt="Walter Zhong, Incoming SWE/AI Intern at Northrop Grumman, Computer Science at NJIT">
 </picture>
 
 I enjoy working on the next generation of defense technology, and building stuff that makes my life easier. Outside of school, I like to explore the city and listen to music, big fan of Starfall, Keshi, and Ella Langley.
