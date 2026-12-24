@@ -1,12 +1,28 @@
-### Hi there 👋
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/banner-dark-narrow.svg">
+  <source media="(max-width: 600px)" srcset="assets/banner-light-narrow.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark-wide.svg">
+  <img src="assets/banner-light-wide.svg" width="100%" alt="Walter Zhong, Incoming SWE Intern at Northrop Grumman, Computer Science at NJIT">
+</picture>
 
-#### I'm Walter Zhong, an Computer Science student at the New Jersey Institute of Technology,
-#### I enjoy building stuff that makes my life easier. Outside of school, I like to explore the city and listen to music, big fan of Starfall, Keshi, and Ejean.
+I enjoy building stuff that makes my life easier. Outside of school, I like to explore the city and listen to music, big fan of Starfall, Keshi, and Ejean.
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/walterzh0ng) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/waltzhong) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:lin.walterzhong@gmail.com) 
+<a href="https://instagram.com/walterzh0ng"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-instagram-dark.svg"><img src="assets/link-instagram-light.svg" width="120" alt="Instagram"></picture></a>&nbsp; <a href="https://linkedin.com/in/waltzhong"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-dark.svg"><img src="assets/link-linkedin-light.svg" width="109" alt="LinkedIn"></picture></a>&nbsp; <a href="mailto:lin.walterzhong@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-email-dark.svg"><img src="assets/link-email-light.svg" width="87" alt="Email"></picture></a>
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white)![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) ![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white)
+<br>
 
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/stack-dark-narrow.svg">
+  <source media="(max-width: 600px)" srcset="assets/stack-light-narrow.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark-wide.svg">
+  <img src="assets/stack-light-wide.svg" width="100%" alt="Tech stack. Languages: Python, C++, C, Java, C#, TypeScript, JavaScript, Bash. Web and backend: React, Next.js, Tailwind CSS, FastAPI, PostgreSQL, Supabase, SQLite. Hardware and 3D: Raspberry Pi, Arduino, Unity, Blender. Tools: Claude API, Vitest, Playwright, Git, Linux, Cloudflare">
+</picture>
 
+<br>
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/contributions-dark-narrow.svg">
+  <source media="(max-width: 600px)" srcset="assets/contributions-light-narrow.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/contributions-dark-wide.svg">
+  <img src="assets/contributions-light-wide.svg" width="100%" alt="Bar chart of my GitHub contributions per week over the past year">
+</picture>
