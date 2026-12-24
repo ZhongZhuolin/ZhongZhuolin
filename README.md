@@ -5,7 +5,7 @@
   <img src="assets/banner-light-wide.svg" width="100%" alt="Walter Zhong, Incoming SWE Intern at Northrop Grumman, Computer Science at NJIT">
 </picture>
 
-I enjoy building stuff that makes my life easier. Outside of school, I like to explore the city and listen to music, big fan of Starfall, Keshi, and Ejean.
+I enjoy working on the next generation of defense technology, and building stuff that makes my life easier. Outside of school, I like to explore the city and listen to music, big fan of Starfall, Keshi, and Ella Langley.
 
 <a href="https://instagram.com/walterzh0ng"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-instagram-dark.svg"><img src="assets/link-instagram-light.svg" width="108" alt="Instagram"></picture></a>&nbsp; <a href="https://linkedin.com/in/waltzhong"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-dark.svg"><img src="assets/link-linkedin-light.svg" width="98" alt="LinkedIn"></picture></a>&nbsp; <a href="mailto:lin.walterzhong@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-email-dark.svg"><img src="assets/link-email-light.svg" width="78" alt="Email"></picture></a>
 
