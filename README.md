@@ -7,9 +7,7 @@
 
 I enjoy building stuff that makes my life easier. Outside of school, I like to explore the city and listen to music, big fan of Starfall, Keshi, and Ejean.
 
-<a href="https://instagram.com/walterzh0ng"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-instagram-dark.svg"><img src="assets/link-instagram-light.svg" width="120" alt="Instagram"></picture></a>&nbsp; <a href="https://linkedin.com/in/waltzhong"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-dark.svg"><img src="assets/link-linkedin-light.svg" width="109" alt="LinkedIn"></picture></a>&nbsp; <a href="mailto:lin.walterzhong@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-email-dark.svg"><img src="assets/link-email-light.svg" width="87" alt="Email"></picture></a>
-
-<br>
+<a href="https://instagram.com/walterzh0ng"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-instagram-dark.svg"><img src="assets/link-instagram-light.svg" width="108" alt="Instagram"></picture></a>&nbsp; <a href="https://linkedin.com/in/waltzhong"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-dark.svg"><img src="assets/link-linkedin-light.svg" width="98" alt="LinkedIn"></picture></a>&nbsp; <a href="mailto:lin.walterzhong@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-email-dark.svg"><img src="assets/link-email-light.svg" width="78" alt="Email"></picture></a>
 
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/stack-dark-narrow.svg">
@@ -17,8 +15,6 @@ I enjoy building stuff that makes my life easier. Outside of school, I like to e
   <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark-wide.svg">
   <img src="assets/stack-light-wide.svg" width="100%" alt="Tech stack. Languages: Python, C++, C, Java, C#, TypeScript, JavaScript, Bash. Web and backend: React, Next.js, Tailwind CSS, FastAPI, PostgreSQL, Supabase, SQLite. Hardware and 3D: Raspberry Pi, Arduino, Unity, Blender. Tools: Claude API, Vitest, Playwright, Git, Linux, Cloudflare">
 </picture>
-
-<br>
 
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/contributions-dark-narrow.svg">

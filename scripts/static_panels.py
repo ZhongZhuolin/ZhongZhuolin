@@ -22,12 +22,12 @@ LINK_ICONS = {
                 '<rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/>',
     "Email": '<rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>',
 }
-LINK_HEIGHT, LINK_PADDING, ICON_SIZE, ICON_GAP = 36, 13, 16, 7
+LINK_HEIGHT, LINK_PADDING, ICON_SIZE, ICON_GAP = 30, 11, 14, 6
 
 ABOUT_LINES = ("Incoming SWE Intern at Northrop Grumman", "Computer Science at NJIT")
 
-PILL_FONT_SIZE, PILL_HEIGHT, PILL_PADDING, PILL_GAP = 15, 32, 14, 8
-LABEL_COLUMN, LABEL_ROW, GROUP_GAP = 160, 32, 20
+PILL_FONT_SIZE, PILL_HEIGHT, PILL_PADDING, PILL_GAP = 14, 26, 11, 6
+LABEL_COLUMN, LABEL_ROW, GROUP_GAP = 140, 20, 8
 
 RING_STYLE = """
     .light { animation: turn 24s linear infinite }
@@ -68,19 +68,18 @@ def draw_ring(theme, center_x, center_y, radius):
 
 
 def render_banner(theme, width):
-    """Return the name next to the ring; phones get the name on two lines."""
+    """Return the name next to the ring; phones get a smaller name."""
     if width == WIDE:
-        height, font_size, ring = 280, 88, (744, 140, 96)
-        name = f'<text class="ink name" x="-5" y="132">Walter Zhong</text>'
-        about_y, line_gap = 178, 30
+        height, font_size, ring = 140, 56, (812, 70, 48)
+        about_y, line_gap = 92, 24
     else:
-        height, font_size, ring = 224, 60, (318, 92, 56)
-        name = '<text class="ink name" x="-3" y="82">Walter <tspan x="-3" dy="60">Zhong</tspan></text>'
-        about_y, line_gap = 178, 25
+        height, font_size, ring = 112, 44, (352, 56, 34)
+        about_y, line_gap = 72, 22
+    name = f'<text class="ink name" x="-3" y="{about_y - 32}">Walter Zhong</text>'
     about = [f'<text class="about" y="{about_y + i * line_gap}">{line}</text>' for i, line in enumerate(ABOUT_LINES)]
     style = f"""
     .name {{ font-size: {font_size}px; letter-spacing: -.045em }}
-    .about {{ font-size: {20 if width == WIDE else 16}px }}{RING_STYLE}"""
+    .about {{ font-size: {17 if width == WIDE else 15}px }}{RING_STYLE}"""
     return svg_page(theme, width, height, ", ".join(["Walter Zhong", *ABOUT_LINES]), [*draw_ring(theme, *ring), name, *about], style)
 
 
@@ -93,9 +92,10 @@ def render_link(theme, label):
         f"<defs>{halo_gradient(width)}</defs>",
         f'<rect class="rim" x="1" y="1" width="{width - 2}" height="{LINK_HEIGHT - 2}" rx="{LINK_HEIGHT // 2 - 1}"/>',
         f'<g class="icon" transform="translate({LINK_PADDING} {icon_y:g}) scale({ICON_SIZE / 24:.4f})">{LINK_ICONS[label]}</g>',
-        f'<text class="ink" x="{text_x}" y="23">{label}</text>',
+        f'<text class="ink" x="{text_x}" y="20">{label}</text>',
     ]
     style = f"""
+    text {{ font-size: {PILL_FONT_SIZE}px }}
     .rim {{ fill: none; stroke: url(#halo); stroke-width: 1.5 }}
     .icon {{ fill: none; stroke: {theme.soft}; stroke-width: 2.25; stroke-linecap: round; stroke-linejoin: round }}"""
     return svg_page(theme, width, LINK_HEIGHT, label, parts, style)
@@ -114,17 +114,17 @@ def render_stack(theme, width):
     parts = [f"<defs>{halo_gradient(width)}</defs>"]
     y = 1
     for group, tools in STACK.items():
-        parts.append(f'<text y="{y + 21}">{group}</text>')
+        parts.append(f'<text y="{y + (18 if width == WIDE else 13)}">{group}</text>')
         x, y = pills_left, y + label_height
         for tool in tools:
             pill_width = round(text_width(tool, PILL_FONT_SIZE) + 2 * PILL_PADDING)
             if x + pill_width > width - 1:
                 x, y = pills_left, y + PILL_HEIGHT + PILL_GAP
             parts.append(f'<rect class="pill" x="{x}" y="{y}" width="{pill_width}" height="{PILL_HEIGHT}" rx="{PILL_HEIGHT // 2}"/>')
-            parts.append(f'<text class="ink" x="{x + pill_width / 2:g}" y="{y + 21}" text-anchor="middle">{tool}</text>')
+            parts.append(f'<text class="ink" x="{x + pill_width / 2:g}" y="{y + 18}" text-anchor="middle">{tool}</text>')
             x += pill_width + PILL_GAP
         y += PILL_HEIGHT + GROUP_GAP
-    style = "\n    .pill { fill: none; stroke: url(#halo); stroke-opacity: .55 }"
+    style = f"\n    text {{ font-size: {PILL_FONT_SIZE}px }}\n    .pill {{ fill: none; stroke: url(#halo); stroke-opacity: .55 }}"
     return svg_page(theme, width, y - GROUP_GAP + 1, "Tech stack", parts, style)
 
 

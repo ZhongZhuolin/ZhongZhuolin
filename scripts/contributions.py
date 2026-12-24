@@ -9,7 +9,7 @@ import urllib.request
 from dataclasses import dataclass
 from datetime import date
 
-from look import save_versions, svg_page
+from look import WIDE, save_versions, svg_page
 
 API_URL = "https://api.github.com/graphql"
 CALENDAR_QUERY = """
@@ -24,8 +24,9 @@ query($login: String!) {
 }
 """
 
-HEIGHT = 312
-PLOT_TOP, PLOT_BOTTOM = 156, 276
+HEIGHT = 140
+TOTAL_Y, PLOT_TOP, PLOT_BOTTOM = 40, 56, 114
+DIGIT_WIDTH = 16
 PLOT_HEIGHT = PLOT_BOTTOM - PLOT_TOP
 MONTH_NAME_SPACE = 36
 
@@ -69,17 +70,26 @@ def short_date(day):
 
 
 def draw_total(weeks):
-    """Draw the yearly total."""
+    """Draw the yearly total with its label beside it."""
     total = sum(week.total for week in weeks)
     noun = "contribution" if total == 1 else "contributions"
     return [
-        f'<text class="ink total" x="-1" y="80">{total:,}</text>',
-        f'<text y="106">{noun} in the past year</text>',
+        f'<text class="ink total" x="-1" y="{TOTAL_Y}">{total:,}</text>',
+        f'<text x="{len(f'{total:,}') * DIGIT_WIDTH + 6}" y="{TOTAL_Y}">{noun} in the past year</text>',
     ]
 
 
+def draw_busiest(weeks, width):
+    """Name the busiest week at the top right, in the color of its bar."""
+    busiest = max(weeks, key=lambda week: week.total)
+    if busiest.total == 0:
+        return []
+    words = f"{busiest.total:,} in the week of {short_date(busiest.start)}"
+    return [f'<text class="peak" x="{width}" y="{TOTAL_Y}" text-anchor="end">{words}</text>']
+
+
 def draw_weeks(weeks, spacing):
-    """Draw a bar per active week and a dot per quiet one, with the busiest week named."""
+    """Draw a bar per active week and a dot per quiet one, with the busiest week highlighted."""
     busiest = max(weeks, key=lambda week: week.total)
     bar_width = round(spacing * 0.55, 1)
     parts = []
@@ -95,13 +105,6 @@ def draw_weeks(weeks, spacing):
             f'<rect class="{kind}" x="{x:.1f}" y="{y:g}" width="{bar_width}" height="{height:g}" '
             f'rx="{min(bar_width, height) / 2:g}"/>'
         )
-        if week is busiest:
-            is_left_half = index < len(weeks) / 2
-            label_x, anchor = (x, "start") if is_left_half else (x + bar_width, "end")
-            parts.append(
-                f'<text class="ink" x="{label_x:.1f}" y="{PLOT_TOP - 12}" text-anchor="{anchor}">'
-                f"{week.total:,} in the week of {short_date(week.start)}</text>"
-            )
     return parts
 
 
@@ -118,7 +121,7 @@ def draw_months(weeks, spacing, width):
     for index in starts:
         x = index * spacing
         if next_free_x <= x <= width - MONTH_NAME_SPACE:
-            parts.append(f'<text class="month" x="{x:.1f}" y="{PLOT_BOTTOM + 28}">{weeks[index].start:%b}</text>')
+            parts.append(f'<text class="month" x="{x:.1f}" y="{PLOT_BOTTOM + 22}">{weeks[index].start:%b}</text>')
             next_free_x = x + MONTH_NAME_SPACE
     return parts
 
@@ -126,10 +129,12 @@ def draw_months(weeks, spacing, width):
 def render_chart(weeks, theme, width):
     """Return the whole chart as SVG text."""
     spacing = width / len(weeks)
-    parts = [*draw_total(weeks), *draw_weeks(weeks, spacing), *draw_months(weeks, spacing, width)]
+    parts = [*draw_total(weeks), *draw_busiest(weeks, width), *draw_weeks(weeks, spacing), *draw_months(weeks, spacing, width)]
     style = f"""
-    .total {{ font-size: 44px; letter-spacing: -.04em }}
-    .month {{ font-size: 13px }}
+    text {{ font-size: {14 if width == WIDE else 13}px }}
+    .total {{ font-size: 28px; letter-spacing: -.04em }}
+    .month {{ font-size: 12px }}
+    .peak {{ fill: {theme.accent} }}
     .bar {{ fill: {theme.soft} }}
     .busiest {{ fill: {theme.accent} }}
     circle {{ fill: {theme.soft}; opacity: .6 }}"""
