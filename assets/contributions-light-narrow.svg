@@ -12,8 +12,8 @@
     .busiest { fill: #3f659f }
     circle { fill: #5f6772; opacity: .6 }
   </style>
-  <text class="ink total" x="-1" y="40">142</text>
-  <text x="54" y="40">contributions in the past year</text>
+  <text class="ink total" x="-1" y="40">67</text>
+  <text x="38" y="40">contributions in the past year</text>
   <text class="peak" x="400" y="40" text-anchor="end">30 in the week of Mar 15</text>
   <circle cx="2.1" cy="113" r="1"/>
   <circle cx="9.6" cy="113" r="1"/>
@@ -29,8 +29,8 @@
   <circle cx="85.1" cy="113" r="1"/>
   <rect class="bar busiest" x="90.6" y="56" width="4.2" height="58" rx="2.1"/>
   <circle cx="100.2" cy="113" r="1"/>
-  <rect class="bar" x="105.7" y="88.8667" width="4.2" height="25.1333" rx="2.1"/>
-  <rect class="bar" x="113.2" y="112.067" width="4.2" height="1.93333" rx="0.966667"/>
+  <rect class="bar" x="105.7" y="100.467" width="4.2" height="13.5333" rx="2.1"/>
+  <circle cx="115.3" cy="113" r="1"/>
   <circle cx="122.9" cy="113" r="1"/>
   <circle cx="130.4" cy="113" r="1"/>
   <circle cx="137.9" cy="113" r="1"/>
@@ -38,22 +38,22 @@
   <circle cx="153.0" cy="113" r="1"/>
   <circle cx="160.6" cy="113" r="1"/>
   <circle cx="168.1" cy="113" r="1"/>
-  <rect class="bar" x="173.6" y="73.4" width="4.2" height="40.6" rx="2.1"/>
-  <rect class="bar" x="181.1" y="69.5333" width="4.2" height="44.4667" rx="2.1"/>
+  <rect class="bar" x="173.6" y="112.067" width="4.2" height="1.93333" rx="0.966667"/>
+  <rect class="bar" x="181.1" y="88.8667" width="4.2" height="25.1333" rx="2.1"/>
   <circle cx="190.8" cy="113" r="1"/>
   <rect class="bar" x="196.2" y="110.133" width="4.2" height="3.86667" rx="1.93333"/>
-  <rect class="bar" x="203.8" y="102.4" width="4.2" height="11.6" rx="2.1"/>
-  <rect class="bar" x="211.3" y="73.4" width="4.2" height="40.6" rx="2.1"/>
-  <rect class="bar" x="218.9" y="102.4" width="4.2" height="11.6" rx="2.1"/>
-  <rect class="bar" x="226.4" y="100.467" width="4.2" height="13.5333" rx="2.1"/>
-  <rect class="bar" x="234.0" y="110.133" width="4.2" height="3.86667" rx="1.93333"/>
+  <rect class="bar" x="203.8" y="108.2" width="4.2" height="5.8" rx="2.1"/>
+  <circle cx="213.4" cy="113" r="1"/>
+  <circle cx="221.0" cy="113" r="1"/>
+  <circle cx="228.5" cy="113" r="1"/>
+  <rect class="bar" x="234.0" y="112.067" width="4.2" height="1.93333" rx="0.966667"/>
   <circle cx="243.6" cy="113" r="1"/>
   <rect class="bar" x="249.1" y="112.067" width="4.2" height="1.93333" rx="0.966667"/>
   <circle cx="258.7" cy="113" r="1"/>
   <rect class="bar" x="264.2" y="112.067" width="4.2" height="1.93333" rx="0.966667"/>
   <circle cx="273.8" cy="113" r="1"/>
   <circle cx="281.3" cy="113" r="1"/>
-  <rect class="bar" x="286.8" y="112.067" width="4.2" height="1.93333" rx="0.966667"/>
+  <circle cx="288.9" cy="113" r="1"/>
   <circle cx="296.4" cy="113" r="1"/>
   <circle cx="304.0" cy="113" r="1"/>
   <circle cx="311.5" cy="113" r="1"/>
@@ -67,7 +67,7 @@
   <circle cx="371.9" cy="113" r="1"/>
   <circle cx="379.5" cy="113" r="1"/>
   <circle cx="387.0" cy="113" r="1"/>
-  <rect class="bar" x="392.5" y="100.467" width="4.2" height="13.5333" rx="2.1"/>
+  <rect class="bar" x="392.5" y="98.5333" width="4.2" height="15.4667" rx="2.1"/>
   <text class="month" x="15.1" y="136">Jan</text>
   <text class="month" x="75.5" y="136">Mar</text>
   <text class="month" x="113.2" y="136">Apr</text>
