@@ -26,10 +26,10 @@
   <circle cx="62.5" cy="113" r="1"/>
   <circle cx="70.0" cy="113" r="1"/>
   <circle cx="77.6" cy="113" r="1"/>
-  <circle cx="85.1" cy="113" r="1"/>
-  <rect class="bar busiest" x="90.6" y="56" width="4.2" height="58" rx="2.1"/>
-  <circle cx="100.2" cy="113" r="1"/>
-  <rect class="bar" x="105.7" y="100.467" width="4.2" height="13.5333" rx="2.1"/>
+  <rect class="bar busiest" x="83.0" y="56" width="4.2" height="58" rx="2.1"/>
+  <circle cx="92.7" cy="113" r="1"/>
+  <rect class="bar" x="98.1" y="100.467" width="4.2" height="13.5333" rx="2.1"/>
+  <circle cx="107.8" cy="113" r="1"/>
   <circle cx="115.3" cy="113" r="1"/>
   <circle cx="122.9" cy="113" r="1"/>
   <circle cx="130.4" cy="113" r="1"/>
@@ -37,20 +37,20 @@
   <circle cx="145.5" cy="113" r="1"/>
   <circle cx="153.0" cy="113" r="1"/>
   <circle cx="160.6" cy="113" r="1"/>
-  <circle cx="168.1" cy="113" r="1"/>
-  <rect class="bar" x="173.6" y="112.067" width="4.2" height="1.93333" rx="0.966667"/>
-  <rect class="bar" x="181.1" y="88.8667" width="4.2" height="25.1333" rx="2.1"/>
-  <circle cx="190.8" cy="113" r="1"/>
-  <rect class="bar" x="196.2" y="110.133" width="4.2" height="3.86667" rx="1.93333"/>
-  <rect class="bar" x="203.8" y="108.2" width="4.2" height="5.8" rx="2.1"/>
+  <rect class="bar" x="166.0" y="112.067" width="4.2" height="1.93333" rx="0.966667"/>
+  <rect class="bar" x="173.6" y="88.8667" width="4.2" height="25.1333" rx="2.1"/>
+  <circle cx="183.2" cy="113" r="1"/>
+  <rect class="bar" x="188.7" y="110.133" width="4.2" height="3.86667" rx="1.93333"/>
+  <rect class="bar" x="196.2" y="108.2" width="4.2" height="5.8" rx="2.1"/>
+  <circle cx="205.9" cy="113" r="1"/>
   <circle cx="213.4" cy="113" r="1"/>
   <circle cx="221.0" cy="113" r="1"/>
-  <circle cx="228.5" cy="113" r="1"/>
-  <rect class="bar" x="234.0" y="112.067" width="4.2" height="1.93333" rx="0.966667"/>
-  <circle cx="243.6" cy="113" r="1"/>
-  <rect class="bar" x="249.1" y="112.067" width="4.2" height="1.93333" rx="0.966667"/>
-  <circle cx="258.7" cy="113" r="1"/>
-  <rect class="bar" x="264.2" y="112.067" width="4.2" height="1.93333" rx="0.966667"/>
+  <rect class="bar" x="226.4" y="112.067" width="4.2" height="1.93333" rx="0.966667"/>
+  <circle cx="236.1" cy="113" r="1"/>
+  <rect class="bar" x="241.5" y="112.067" width="4.2" height="1.93333" rx="0.966667"/>
+  <circle cx="251.2" cy="113" r="1"/>
+  <rect class="bar" x="256.6" y="112.067" width="4.2" height="1.93333" rx="0.966667"/>
+  <circle cx="266.3" cy="113" r="1"/>
   <circle cx="273.8" cy="113" r="1"/>
   <circle cx="281.3" cy="113" r="1"/>
   <circle cx="288.9" cy="113" r="1"/>
@@ -66,13 +66,13 @@
   <circle cx="364.4" cy="113" r="1"/>
   <circle cx="371.9" cy="113" r="1"/>
   <circle cx="379.5" cy="113" r="1"/>
-  <circle cx="387.0" cy="113" r="1"/>
-  <rect class="bar" x="392.5" y="98.5333" width="4.2" height="15.4667" rx="2.1"/>
-  <text class="month" x="15.1" y="136">Jan</text>
-  <text class="month" x="75.5" y="136">Mar</text>
-  <text class="month" x="113.2" y="136">Apr</text>
-  <text class="month" x="181.1" y="136">Jun</text>
-  <text class="month" x="241.5" y="136">Aug</text>
-  <text class="month" x="279.2" y="136">Sep</text>
-  <text class="month" x="339.6" y="136">Nov</text>
+  <rect class="bar" x="384.9" y="98.5333" width="4.2" height="15.4667" rx="2.1"/>
+  <circle cx="394.6" cy="113" r="1"/>
+  <text class="month" x="7.5" y="136">Jan</text>
+  <text class="month" x="67.9" y="136">Mar</text>
+  <text class="month" x="105.7" y="136">Apr</text>
+  <text class="month" x="173.6" y="136">Jun</text>
+  <text class="month" x="234.0" y="136">Aug</text>
+  <text class="month" x="271.7" y="136">Sep</text>
+  <text class="month" x="332.1" y="136">Nov</text>
 </svg>
